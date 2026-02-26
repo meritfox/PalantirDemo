@@ -1,0 +1,29 @@
+# Dependencies
+regiment-legacy-app/node_modules/
+
+# Next.js build
+regiment-legacy-app/.next/
+regiment-legacy-app/out/
+
+# Misc
+.DS_Store
+*.pem
+Thumbs.db
+
+# Debug
+npm-debug.log*
+
+# ENV
+.env*.local
+
+# IDE
+.vscode/
+.idea/
+
+# Reference images (not needed in repo)
+*.webp
+*.jpg
+*.png
+!regiment-legacy-app/**/*.png
+!regiment-legacy-app/**/*.jpg
+!regiment-legacy-app/**/*.webp
